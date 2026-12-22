@@ -1,0 +1,16 @@
+{
+  "name": "Offline 360 & Image Sequence Viewer — VAIZU",
+  "short_name": "Offline Viewer",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#13161c",
+  "theme_color": "#1c212b",
+  "icons": [
+    {
+      "src": "Slate-Generator.ico",
+      "sizes": "16x16 32x32 48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}

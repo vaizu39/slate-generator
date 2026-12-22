@@ -1,0 +1,25 @@
+# Hasil export (PNG hasil download, bukan source)
+slate_S*_C*.png
+exports/
+output/
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Log & cache
+*.log
+npm-debug.log*
+.cache/
+
+# Environment
+.env
+.env.*
